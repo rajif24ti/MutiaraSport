@@ -2,6 +2,8 @@
 
 Situs web untuk **PB Mutiara** dan **Toko Mutiara Sport** di Pangkalan Kerinci. Satu aplikasi dengan dua sisi: beranda publik untuk memperkenalkan klub dan toko, serta dashboard pribadi untuk mencatat keuangan toko dan SPP atlet.
 
+mutiarasport.netlify.app
+
 ## Fitur
 
 ### Halaman publik
