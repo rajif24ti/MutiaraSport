@@ -1,0 +1,18 @@
+# Mutiara Sport is a plain static site (HTML, CSS and JS in one file) with no
+# build step, so the repository root is published as-is.
+[build]
+  publish = "."
+  command = ""
+
+# The app's page is committed as "index.html.html", so serve it at the site
+# root. The app uses hash-based routing (#beranda, #dashboard, ...), so only
+# the root path needs to point at it.
+[[redirects]]
+  from = "/"
+  to = "/index.html.html"
+  status = 200
+
+[[redirects]]
+  from = "/index.html"
+  to = "/index.html.html"
+  status = 200
